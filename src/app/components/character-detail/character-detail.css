@@ -1,0 +1,137 @@
+.character-detail {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2.5rem;
+  background-color: var(--bg-secondary);
+  border-radius: 24px;
+  box-shadow: var(--card-shadow);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.character-detail img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 16px;
+  margin: 0 auto;
+  display: block;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  border: 4px solid var(--bg-lighter);
+}
+
+.character-detail h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin: 0;
+  background: linear-gradient(to right, var(--text-primary), var(--accent-green));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.info-item {
+  background: var(--bg-lighter);
+  padding: 1.2rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--accent-green);
+}
+
+.info-item strong {
+  display: block;
+  color: var(--accent-green);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.4rem;
+}
+
+.info-item span {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.episodes-section {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.episodes-section h3 {
+  color: var(--accent-blue);
+  margin-bottom: 1.2rem;
+  font-size: 1.5rem;
+}
+
+.episodes-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.episode-tag {
+  background: var(--bg-lighter);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.episode-tag:hover {
+  border-color: var(--accent-blue);
+  color: var(--text-primary);
+}
+
+button {
+  margin: 2rem auto 0;
+  padding: 0.8rem 2.5rem;
+  background: var(--accent-green);
+  color: var(--bg-primary);
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  box-shadow: var(--portal-glow);
+  transform: scale(1.05);
+}
+
+#location {
+  cursor: pointer;
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
+
+#location:hover {
+  color: var(--text-primary);
+  text-shadow: 0 0 8px var(--accent-blue);
+}

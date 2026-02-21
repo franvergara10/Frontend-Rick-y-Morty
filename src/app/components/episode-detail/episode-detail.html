@@ -1,0 +1,24 @@
+<div class="episode-detail">
+    @if (episode().id){
+    <h2>{{episode().id}} - {{episode().name}}</h2>
+
+    <div class="info-grid">
+        <div class="info-item">
+            <strong>Episode</strong>
+            <span>{{episode().episode}}</span>
+        </div>
+        <div class="info-item">
+            <strong>Air Date</strong>
+            <span>{{episode().airDate}}</span>
+        </div>
+        <div class="info-item">
+            <strong>Created</strong>
+            <span>{{episode().created | date:'mediumDate'}}</span>
+        </div>
+    </div>
+
+    <button (click)="goBack()">Volver</button>
+    }@else{
+    <p class="error-msg">El episodio no existe o no se pudo cargar.</p>
+    }
+</div>

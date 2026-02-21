@@ -1,0 +1,97 @@
+.characters-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 2rem;
+    padding: 2.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.character-div {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    padding: 1.2rem;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.character-div::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to bottom, var(--accent-green-glow), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.character-div:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-green);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6), var(--portal-glow);
+}
+
+.character-div:hover::before {
+    opacity: 1;
+}
+
+.character-div img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    z-index: 1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.character-div p {
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    z-index: 1;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 3rem 0;
+    width: 100%;
+}
+
+.buttons button {
+    padding: 0.8rem 2rem;
+    min-width: 160px;
+    background: var(--bg-lighter);
+    color: var(--text-primary);
+    border: 2px solid var(--accent-green);
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.buttons button:hover:not(:disabled) {
+    background: var(--accent-green);
+    color: var(--bg-primary);
+    box-shadow: var(--portal-glow);
+    transform: scale(1.05);
+}
+
+.buttons button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    border-color: var(--text-muted);
+}

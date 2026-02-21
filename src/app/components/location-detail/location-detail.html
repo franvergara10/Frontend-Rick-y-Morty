@@ -1,0 +1,24 @@
+<div class="location-detail">
+    @if (location().id) {
+    <h2>{{ location().name }}</h2>
+
+    <div class="info-grid">
+        <div class="info-item">
+            <strong>Tipo</strong>
+            <span>{{ location().type }}</span>
+        </div>
+        <div class="info-item">
+            <strong>Dimensión</strong>
+            <span>{{ location().dimension }}</span>
+        </div>
+        <div class="info-item">
+            <strong>Creado</strong>
+            <span>{{ location().created | date:'mediumDate' }}</span>
+        </div>
+    </div>
+
+    <button (click)="goBack()">Volver</button>
+    }@else {
+    <p class="error-msg">Esta localización no existe o no se ha podido cargar.</p>
+    }
+</div>
